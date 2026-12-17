@@ -7,7 +7,7 @@ $ogImage = "assets/mechanical-simulation.png";
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-  	<title>Reciprocating Quick Return and Crankshaft Motion Simulation</title>
+  	<title><?php echo $pageTitle; ?></title>
 	<link rel="author" href="https://repulsivecoder.pro" />
 	<meta name="author" content="RepulsiveCoder" />
 	<link rel="author" href="https://abdullahibnealam.com" />
@@ -15,8 +15,6 @@ $ogImage = "assets/mechanical-simulation.png";
 	<meta name="keywords" content="<?php echo $keywords; ?>" />
 	<meta name="description" content="<?php echo $pageDescription; ?>" />
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="shortcut icon" type="image/png" href="assets/favicon.png">
-	<link rel="stylesheet" href="assets/style.css" type="text/css" />
     <meta property="og:title" content="<?php echo $pageTitle; ?>"/>
     <meta property="og:description" content="<?php echo $pageDescription; ?>"/>
     <meta property="og:image" content="<?php echo $ogImage; ?>"/>
@@ -36,7 +34,7 @@ $ogImage = "assets/mechanical-simulation.png";
 		</div>
 		<div id="mainContainer" class="main-container center">
 			<div class="window center" style="max-width: 1024px; margin-left: auto; margin-right: auto;">
-				<h3>Simulation of Quick Return and Crankshaft Motion</h3>
+				<h3><?php echo $pageTitle; ?></h3>
 				<div style="max-width: 800px; aspect-ratio: 8/5; margin-left: auto; margin-right: auto;">
 					<object>
 						<embed src="assets/mechanical-motion-simulation.swf" style="width: 100%; height: 100%;" autoplay="on" />
