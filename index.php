@@ -37,9 +37,9 @@ $ogImage = "assets/mechanical-simulation.png";
 		<div id="mainContainer" class="main-container center">
 			<div class="window center" style="max-width: 1024px; margin-left: auto; margin-right: auto;">
 				<h3>Simulation of Quick Return and Crankshaft Motion</h3>
-				<div style="max-width: 800px; margin-left: auto; margin-right: auto;">
+				<div style="max-width: 800px; aspect-ratio: 8/5; margin-left: auto; margin-right: auto;">
 					<object>
-						<embed src="assets/mechanical-motion-simulation.swf" width="800" height="500" autoplay="on" />
+						<embed src="assets/mechanical-motion-simulation.swf" style="width: 100%; height: 100%;" autoplay="on" />
 					</object>
 					<div class="window" style="margin-bottom: 0">Thanks to <a href="https://ruffle.rs/">https://ruffle.rs/</a> for Bringing Back Flash Player Emulator</div>
 				</div>
