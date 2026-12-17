@@ -11,7 +11,7 @@ Designed for mechanical engineering education and visualization, the simulator a
 **Author:** Abdullah Ibne Alam <br />
 **Date:** August 25, 2004 <br />
 **Built with:** Macromedia Flash MX & ActionScript <br />
-**Live Demo:** [🔗 https://demo.repulsivecoder.pro/simulation-of-quick-return-and-crankshaft-motion/](https://demo.repulsivecoder.pro/simulation-of-quick-return-and-crankshaft-motion/)
+**Live Demo:** [🔗 https://showcase.repulsivecoder.pro/simulation-of-quick-return-and-crankshaft-motion/](https://showcase.repulsivecoder.pro/simulation-of-quick-return-and-crankshaft-motion/)
 
 
 | Simulation Start Position | Simulation Running |
